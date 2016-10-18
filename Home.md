@@ -8,7 +8,9 @@ To acesse the feature of inject, add import of "Injecter" class.
 
 To inject the dependencies on the Java object, simply run the following command:
 
-`Object obj = new Injecter<Object>().injectFrom(obj, anotherObject);`
+`Object obj = new Injecter<Object>().injectFrom(obj, jsonData);`
+
+The "jsonData" can be, at this moment, a JSONObject or JSONArray.
 
 
 ### Final considerations
